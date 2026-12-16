@@ -1,0 +1,232 @@
+motif_id,lyric_id,match_type,notes
+M001,a11t01l016,exact,baby do you know what you wanna hear
+M001,a11t01l048,exact,
+M001,a11t01l052,partial,
+M001,a11t05l065,exact,
+M001,a11t05l043,partial,
+M001,a11t04l009,partial,
+M001,a11t04l050,partial,
+M001,a11t04l030,partial,
+M001,a11t04l025,partial,
+M001,a11t09l017,partial,
+M001,a12t10l041,exact,
+M001,a12t17l050,exact,
+M001,a12t17l033,partial,
+M001,a12t16l051,partial,
+M001,a12t16l043,exact,
+M001,a12t16l030,partial,
+M001,a12t16l022,exact,
+M001,a12t10l041,exact,
+M001,a12t10l044,partial,
+M001,a12t10l008,partial,
+M001,a11t01l054,partial,
+M001,a12t10l046,partial,
+M001,a11t08l018,partial,
+M002,a11t01l072,partial,grand restore
+M002,a11t10l068,partial,
+M002,a1t07l004,exact,
+M002,a6t01l011,partial,
+M002,a6t01l031,partial,
+M003,a2t12l008,exact,autumn every day
+M003,a11t05l017,partial,
+M003,a11t05l060,partial,
+M003,a11t05l074,partial,
+M003,a11t06l040,partial,
+M003,a11t09l049,partial,
+M003,a5t01l011,partial,
+M004,a5t11l055,exact,between your arms
+M004,a11t01l073,partial,
+M004,a11t04l042,partial,
+M004,a11t04l060,partial,
+M004,a11t04l061,partial,
+M004,a11t04l062,partial,
+M005,a5t01l004,partial,play pretend
+M005,a5t04l057,partial,
+M005,a7t01l036,exact,
+M005,a7t01l055,exact,
+M005,a7t01l051,partial,
+M005,a7t01l047,partial,
+M005,a7t01l032,partial,
+M005,a7t01l018,exact,
+M005,a7t01l014,partial,
+M005,a8t01l029,partial,
+M006,a5t04l044,partial,red and green
+M006,a5t08l038,partial,
+M007,a5t08l017,exact,make it on my own
+M007,a7t01l011,partial,
+M007,a7t01l029,partial,
+M007,a7t01l044,partial,
+M008,a11t05l073,exact,shade of grey
+M008,a12t10l055,partial,
+M008,a12t16l049,partial,
+M008,a9t01l039,partial,
+M009,a11t05l071,exact,for a rainy day
+M009,a12t16l050,exact,
+M010,a2t08l011,exact,sand and glass
+M010,a11t06l010,exact,
+M011,a11t02l013,exact,not quite there
+M011,a11t02l015,exact,
+M011,a11t02l039,exact,
+M011,a11t02l041,exact,
+M011,a11t06l011,exact,
+M012,a2t02l002,exact,walking round the corner again
+M012,a2t02l021,exact,
+M012,a11t01l041,exact
+M013,a5t02l009,exact,gentle heart
+M013,a5t02l011,exact,
+M013,a5t02l013,exact,
+M013,a5t02l023,exact,
+M013,a5t02l025,exact,
+M013,a5t02l027,exact,
+M013,a5t05l016,exact,
+M013,a5t05l033,exact,
+M013,a5t05l041,exact,
+M013,a11t10l031,exact,
+M013,a12t15l044,exact,
+M013,a3t01l011,exact,
+M013,a3t01l031,exact,
+M014,a5t07l020,exact,blackest night
+M014,a7t02l031,exact,
+M015,a7t02l046,exact,naught but my pride
+M015,a12t13l052,exact,
+M016,a7t02l010,exact,golden hour
+M016,a12t13l047,exact,
+M017,a7t02l011,exact,is it really true
+M017,a7t02l048,exact,
+M017,a12t13l048,exact
+M018,a11t11l014,exact,can we wander for a spell
+M018,a11t11l037,exact,
+M018,a11t11l053,exact,
+M018,a12t17l012,exact,
+M019,a5t06l013,exact,gummyworm
+M019,a11t02l033,exact,
+M020,a2t02l020,exact,stay right here
+M020,a12t15l008,exact,
+M021,a2t11l019,exact,never anything less than free
+M021,a11t09l037,exact,
+M022,a2t13l027,exact,i love you i adore you
+M022,a5t03l007,partial,
+M023,a12t10l028,partial,manifesto
+M023,a12t16l050,exact,
+M024,a1t03l017,exact,she came to me in a dream
+M024,a1t07l017,exact,
+M025,a5t05l005,exact, a fire lit within my chest
+M025,a11t04l043,partial,
+M026,a1t09l023,exact,an outlook darker than the black of night
+M026,a2t11l038,exact,
+M027,a1t04l010,exact,imaginary girl
+M027,a2t08l021,partial,
+M028,a1t04l001,exact,staring down the edge of the cliff
+M028,a2t08l001,partial,
+M029,a11t10l036,exact,i try so hard to trust you
+M029,a12t14l016,exact,
+M030,a11t10l037,exact,i hold out for the breakthrough
+M030,a12t14l017,exact,
+M031,a11t10l038,exact,it never seems to reach you
+M031,a12t14l018,exact,
+M032,a11t10l001,exact,my darling my companion
+M032,a11t10l004,exact,
+M032,a11t10l007,partial,
+M032,a11t10l010,partial,
+M032,a11t10l016,exact,
+M032,a11t10l029,exact,
+M032,a11t10l032,exact,
+M032,a11t10l035,partial,
+M032,a11t10l039,partial,
+M032,a11t10l045,exact,
+M032,a12t14l019,exact,
+M033,a11t05l016,exact,cadmium colors
+M033,a11t05l037,exact,
+M033,a11t05l059,exact,
+M033,a11t09l049,partial,
+M034,a5t07l022,exact,stay right by your side
+M034,a5t07l047,exact,
+M035,a7t02l047,partial
+M036,a5t08l022,partial,bittersweet
+M036,a5t05l044,exact,
+M036,a5t10l033,exact,
+M036,a5t10l041,exact,
+M036,a5t10l050,exact,
+M036,a5t10l058,exact,
+M036,a10t01l016,exact,
+M036,a10t01l050,exact,
+M037,a2t13l009,exact,hold me tightly
+M037,a3t01l009,exact,
+M037,a5t07l025,partial,
+M037,a5t07l050,partial,
+M037,a11t04l029,partial,
+M037,a11t09l013,partial,
+M037,a11t09l032,partial,
+M037,a11t09l053,partial,
+M038,a6t01l009,exact,this feelings felt for
+M038,a11t09l031,exact,
+M039,a4t01l039,exact,just a little longer
+M039,a11t10l062,exact,
+M040,a4t01l042,exact,and you could be my lover
+M040,a11t10l065,exact,
+M041,a4t01l040,exact,time pass slower
+M041,a11t10l063,exact,
+M042,a8t01l005,exact,love me like
+M043,a6t01l001,partial,
+M044,a8t01l013,exact,bullet with your name
+M044,a8t01l034,exact,
+M044,a11t08l036,exact,
+M044,a11t05l049,partial,
+M044,a11t05l071,partial,
+M044,a12t10l011,partial,
+M045,a7t01l001,exact,and get excited for a moment
+M045,a8t01l012,exact,
+M045,a12t17l001,partial,
+M046,a5t03l032,exact,shatters like its glass
+M046,a12t15l042,partial,
+M047,a8t01l024,exact,see your face
+M047,a12t15l001,partial,
+M047,a12t15l018,partial,
+M047,a12t15l043,partial,
+M048,a8t01l049,partial,endless repertoire
+M048,a11t11l006,exact,
+M049,a8t01l028,exact,simple silhouette
+M049,a11t08l006,partial,
+M049,a11t08l031,partial,
+M050,a5t08l017,partial,make it on your own
+M050,a7t01l011,exact,
+M050,a7t01l029,exact,
+M050,a7t01l044,exact,
+M050,a8t01l043,exact,
+M051,a7t01l006,exact,paint a pattern
+M051,a8t01l033,exact,
+M052,a7t01l052,exact,make it pretty far
+M052,a8t01l047,partial,
+M053,a8t01l030,exact,love that lasts
+M053,a11t06l012,exact,
+M054,a1t01l015,exact,decree
+M054,a12t16l029,partial,
+M055,a5t04l022,exact,no holding up to scrutiny
+M055,a5t09l065,exact,
+M056,a11t01l025,exact,dream together
+M056,a11t01l029,exact,
+M056,a11t01l057,exact,
+M056,a11t01l061,exact,
+M056,a12t16l008,exact,
+M057,a11t04l040,exact,drifting out of view
+M057,a12t10l009,exact,
+M058,a1t04l021,exact,drifting away
+M058,a2t03l026,exact,
+M058,a2t04l026,exact,
+M059,a11t09l020,exact,welcome to the fiction
+M059,a5t09l001,exact,
+M059,a5t09l065,exact,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
