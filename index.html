@@ -35,7 +35,6 @@ svg{display:block;width:100%;height:auto;max-height:78vh;touch-action:manipulati
 </main>
 <div id="tip"></div>
 <script>
-// ---- Data: read from lyrics.csv and motif_lines.csv (same folder as this page) ----
 function parseCSV(text) {
   text = text.replace(/^\uFEFF/, "");
   const rows = []; let row = [], f = "", q = false;
@@ -57,7 +56,6 @@ async function loadCSV(url) {
   return parseCSV(await res.text());
 }
 
-// Same colour conversion as R's hcl()
 function hcl(h, c, l) {
   const WU = 0.1978398, WV = 0.4683363, g = u => u > 0.00304 ? 1.055 * Math.pow(u, 1 / 2.4) - 0.055 : 12.92 * u;
   h = h * Math.PI / 180;
@@ -70,10 +68,10 @@ function hcl(h, c, l) {
   return rgb;
 }
 const hex = rgb => "#" + rgb.map(v => v.toString(16).padStart(2, "0")).join("");
-const DARKEN = 0.9;     // shade of every second track within a release (1 = no difference)
+const DARKEN = 0.9;  
 
 function buildData(L, T) {
-  const pos = new Map(L.map((r, i) => [r.lyric_id, i]));       // row order = release order
+  const pos = new Map(L.map((r, i) => [r.lyric_id, i]));     
   const names = new Map(), songs = [], sIdx = new Map();
   L.forEach((r, i) => {
     const aid = +r.album_id;
@@ -82,7 +80,7 @@ function buildData(L, T) {
     songs[sIdx.get(r.song_id)].c++;
   });
 
-  // One colour per release: evenly spaced hues, stepped so neighbours contrast
+  
   const n = Math.max(...names.keys());
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
   let stride = 1, best = Infinity;
@@ -96,7 +94,6 @@ function buildData(L, T) {
     s.f = hex(seen[s.a] % 2 === 0 ? base[s.a].map(v => Math.round(v * DARKEN)) : base[s.a]);
   });
 
-  // Arcs: from each motif's first line to every later line
   const byMotif = new Map();
   T.forEach(t => { if (!byMotif.has(t.motif_id)) byMotif.set(t.motif_id, []); byMotif.get(t.motif_id).push(t); });
   const arcs = [];
@@ -123,7 +120,6 @@ function buildData(L, T) {
   } catch (err) {
     const p = document.createElement("p");
     p.style.cssText = "color:#8c8c8c;text-align:center;margin:3em 1em";
-    p.textContent = "Could not load lyrics.csv and motif_lines.csv (" + err.message + "). Put them in the same folder as this page and open it through a web server, not as a local file.";
     document.querySelector("main").prepend(p);
   }
 })();
@@ -181,7 +177,7 @@ function activate(i, e) {
   svg.classList.add("dim");
   hl.setAttribute("d", arcPath(a)); hl.setAttribute("stroke", D.mc[a.m]); hl.style.display = "";
   [a.a, a.b].forEach((v, k) => { ticks[k].setAttribute("x1", X(v)); ticks[k].setAttribute("x2", X(v)); ticks[k].setAttribute("visibility", "visible"); });
-  show(line(a.a) + line(a.b) + (a.y ? `<small>${esc(a.y)}</small>` : ""), e);
+  show(line(a.a) + line(a.b), e);
 }
 function clear() { active = null; svg.classList.remove("dim"); hl.style.display = "none"; ticks.forEach(t => t.setAttribute("visibility", "hidden")); hide(); }
 function show(html, e) { tip.innerHTML = html; tip.style.display = "block"; place(e); }
